@@ -1,0 +1,122 @@
+2025-08-21 09:59:10,122 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 09:59:10,123 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 09:59:13,992 - claude_sonnet_agent - ERROR - Failed to initialize agent: This modeling file requires the following packages that were not found in your environment: tiktoken. Run `pip install tiktoken`
+2025-08-21 10:05:30,739 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 10:05:30,740 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 11:16:01,444 - memory_manager - INFO - Loaded 0 memories from disk
+2025-08-21 11:16:01,452 - tool_manager - INFO - Registered tool: codebase_search
+2025-08-21 11:16:01,454 - tool_manager - INFO - Registered tool: read_file
+2025-08-21 11:16:01,454 - tool_manager - INFO - Registered tool: edit_file
+2025-08-21 11:16:01,455 - tool_manager - INFO - Registered tool: list_dir
+2025-08-21 11:16:01,456 - tool_manager - INFO - Registered tool: grep_search
+2025-08-21 11:16:01,456 - tool_manager - INFO - Registered tool: run_terminal_cmd
+2025-08-21 11:16:01,501 - claude_sonnet_agent - INFO - File watching enabled
+2025-08-21 11:16:01,619 - file_watcher - INFO - File modified: .\claude_sonnet_agent.py
+2025-08-21 11:16:01,828 - claude_sonnet_agent - INFO - Loaded context for 7 files
+2025-08-21 11:16:01,829 - claude_sonnet_agent - INFO - Claude Sonnet agent initialized successfully
+2025-08-21 11:16:01,918 - claude_sonnet_agent - INFO - Processing request: Generate a Python function to calculate prime numbers...
+2025-08-21 11:16:01,921 - tool.codebase_search - INFO - Searching codebase for: Generate a Python function to calculate prime numbers
+2025-08-21 11:18:51,591 - claude_sonnet_agent - INFO - Processing request: Explain the differences between lists and tuples in Python...
+2025-08-21 11:18:51,608 - tool.codebase_search - INFO - Searching codebase for: Explain the differences between lists and tuples in Python
+2025-08-21 11:18:52,338 - claude_sonnet_agent - INFO - Processing request: Create a simple REST API endpoint using Flask...
+2025-08-21 11:18:52,338 - tool.codebase_search - INFO - Searching codebase for: Create a simple REST API endpoint using Flask
+2025-08-21 11:21:58,573 - claude_sonnet_agent - INFO - Processing request: Show me how to implement error handling in JavaScript...
+2025-08-21 11:21:58,592 - tool.codebase_search - INFO - Searching codebase for: Show me how to implement error handling in JavaScript
+2025-08-21 11:25:06,446 - tool_manager - INFO - Tool manager shutdown complete
+2025-08-21 11:25:06,460 - claude_sonnet_agent - INFO - Claude Sonnet agent shutdown complete
+2025-08-21 11:25:57,976 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 11:25:57,977 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 11:27:16,358 - memory_manager - INFO - Loaded 0 memories from disk
+2025-08-21 11:27:16,367 - tool_manager - INFO - Registered tool: codebase_search
+2025-08-21 11:27:16,368 - tool_manager - INFO - Registered tool: read_file
+2025-08-21 11:27:16,369 - tool_manager - INFO - Registered tool: edit_file
+2025-08-21 11:27:16,369 - tool_manager - INFO - Registered tool: list_dir
+2025-08-21 11:27:16,369 - tool_manager - INFO - Registered tool: grep_search
+2025-08-21 11:27:16,370 - tool_manager - INFO - Registered tool: run_terminal_cmd
+2025-08-21 11:27:16,788 - claude_sonnet_agent - INFO - File watching enabled
+2025-08-21 11:27:17,143 - claude_sonnet_agent - INFO - Loaded context for 8 files
+2025-08-21 11:27:17,144 - claude_sonnet_agent - INFO - Claude Sonnet agent initialized successfully
+2025-08-21 11:27:17,320 - file_watcher - INFO - File created: .\codepilot_cli.log
+2025-08-21 11:38:11,568 - tool_manager - INFO - Tool manager shutdown complete
+2025-08-21 11:38:11,568 - claude_sonnet_agent - INFO - Claude Sonnet agent shutdown complete
+2025-08-21 11:38:39,122 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 11:38:39,123 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 11:39:56,774 - memory_manager - INFO - Loaded 0 memories from disk
+2025-08-21 11:39:56,787 - tool_manager - INFO - Registered tool: codebase_search
+2025-08-21 11:39:56,788 - tool_manager - INFO - Registered tool: read_file
+2025-08-21 11:39:56,788 - tool_manager - INFO - Registered tool: edit_file
+2025-08-21 11:39:56,791 - tool_manager - INFO - Registered tool: list_dir
+2025-08-21 11:39:56,791 - tool_manager - INFO - Registered tool: grep_search
+2025-08-21 11:39:56,792 - tool_manager - INFO - Registered tool: run_terminal_cmd
+2025-08-21 11:39:57,105 - claude_sonnet_agent - INFO - File watching enabled
+2025-08-21 11:39:57,495 - claude_sonnet_agent - INFO - Loaded context for 8 files
+2025-08-21 11:39:57,495 - claude_sonnet_agent - INFO - Claude Sonnet agent initialized successfully
+2025-08-21 11:40:36,143 - claude_sonnet_agent - INFO - Processing request: hi...
+2025-08-21 11:40:36,169 - tool.codebase_search - INFO - Searching codebase for: hi
+2025-08-21 11:43:32,124 - tool_manager - INFO - Tool manager shutdown complete
+2025-08-21 11:43:32,135 - claude_sonnet_agent - INFO - Claude Sonnet agent shutdown complete
+2025-08-21 11:45:22,816 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 11:45:22,817 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 11:45:57,505 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 11:45:57,505 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 11:49:18,301 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 11:49:18,301 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 11:50:14,944 - memory_manager - INFO - Loaded 0 memories from disk
+2025-08-21 11:50:14,953 - tool_manager - INFO - Registered tool: codebase_search
+2025-08-21 11:50:14,954 - tool_manager - INFO - Registered tool: read_file
+2025-08-21 11:50:14,954 - tool_manager - INFO - Registered tool: edit_file
+2025-08-21 11:50:14,955 - tool_manager - INFO - Registered tool: list_dir
+2025-08-21 11:50:14,955 - tool_manager - INFO - Registered tool: grep_search
+2025-08-21 11:50:14,955 - tool_manager - INFO - Registered tool: run_terminal_cmd
+2025-08-21 11:50:15,206 - claude_sonnet_agent - INFO - Loaded context for 5 files
+2025-08-21 11:50:15,206 - claude_sonnet_agent - INFO - Claude Sonnet agent initialized successfully
+2025-08-21 11:50:24,876 - claude_sonnet_agent - INFO - Processing request: hi...
+2025-08-21 11:50:24,883 - tool.codebase_search - INFO - Searching codebase for: hi
+2025-08-21 11:50:54,102 - tool_manager - INFO - Tool manager shutdown complete
+2025-08-21 11:50:54,111 - claude_sonnet_agent - INFO - Claude Sonnet agent shutdown complete
+2025-08-21 11:51:27,850 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 11:51:27,850 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 11:52:31,875 - memory_manager - INFO - Loaded 0 memories from disk
+2025-08-21 11:52:31,882 - tool_manager - INFO - Registered tool: codebase_search
+2025-08-21 11:52:31,883 - tool_manager - INFO - Registered tool: read_file
+2025-08-21 11:52:31,884 - tool_manager - INFO - Registered tool: edit_file
+2025-08-21 11:52:31,884 - tool_manager - INFO - Registered tool: list_dir
+2025-08-21 11:52:31,885 - tool_manager - INFO - Registered tool: grep_search
+2025-08-21 11:52:31,886 - tool_manager - INFO - Registered tool: run_terminal_cmd
+2025-08-21 11:52:32,086 - claude_sonnet_agent - INFO - Loaded context for 5 files
+2025-08-21 11:52:32,087 - claude_sonnet_agent - INFO - Claude Sonnet agent initialized successfully
+2025-08-21 11:53:15,612 - claude_sonnet_agent - INFO - Processing request: make one directory and make one full flaged scintific clalculator...
+2025-08-21 11:53:15,613 - tool.codebase_search - INFO - Searching codebase for: make one directory and make one full flaged scintific clalculator
+2025-08-21 12:14:38,908 - claude_sonnet_agent - INFO - Processing request: make one directory and make one full flaged scintific clalculator...
+2025-08-21 12:14:38,932 - tool.codebase_search - INFO - Searching codebase for: make one directory and make one full flaged scintific clalculator
+2025-08-21 12:22:24,933 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 12:22:24,934 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 12:23:36,949 - memory_manager - INFO - Loaded 0 memories from disk
+2025-08-21 12:23:36,958 - tool_manager - INFO - Registered tool: codebase_search
+2025-08-21 12:23:36,958 - tool_manager - INFO - Registered tool: read_file
+2025-08-21 12:23:36,958 - tool_manager - INFO - Registered tool: edit_file
+2025-08-21 12:23:36,958 - tool_manager - INFO - Registered tool: list_dir
+2025-08-21 12:23:36,958 - tool_manager - INFO - Registered tool: grep_search
+2025-08-21 12:23:36,959 - tool_manager - INFO - Registered tool: run_terminal_cmd
+2025-08-21 12:23:37,152 - claude_sonnet_agent - INFO - Loaded context for 5 files
+2025-08-21 12:23:37,152 - claude_sonnet_agent - INFO - Claude Sonnet agent initialized successfully
+2025-08-21 12:23:59,348 - claude_sonnet_agent - INFO - Processing request: hi...
+2025-08-21 12:23:59,351 - tool.codebase_search - INFO - Searching codebase for: hi
+2025-08-21 13:11:40,324 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 13:11:40,324 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 13:13:16,252 - claude_sonnet_agent - INFO - Initializing Claude Sonnet 4 replica agent...
+2025-08-21 13:13:16,253 - claude_sonnet_agent - INFO - Loading model: THUDM/glm-4-9b-chat
+2025-08-21 13:14:10,418 - memory_manager - INFO - Loaded 0 memories from disk
+2025-08-21 13:14:10,431 - tool_manager - INFO - Registered tool: codebase_search
+2025-08-21 13:14:10,431 - tool_manager - INFO - Registered tool: read_file
+2025-08-21 13:14:10,431 - tool_manager - INFO - Registered tool: edit_file
+2025-08-21 13:14:10,431 - tool_manager - INFO - Registered tool: list_dir
+2025-08-21 13:14:10,431 - tool_manager - INFO - Registered tool: grep_search
+2025-08-21 13:14:10,431 - tool_manager - INFO - Registered tool: run_terminal_cmd
+2025-08-21 13:14:10,860 - claude_sonnet_agent - INFO - File watching enabled
+2025-08-21 13:14:10,990 - claude_sonnet_agent - INFO - Loaded context for 6 files
+2025-08-21 13:14:10,990 - claude_sonnet_agent - INFO - Claude Sonnet agent initialized successfully
+2025-08-21 13:14:25,826 - claude_sonnet_agent - INFO - Processing request: hi...
+2025-08-21 13:14:25,833 - tool.codebase_search - INFO - Searching codebase for: hi
+2025-08-21 13:51:47,508 - tool_manager - INFO - Tool manager shutdown complete
+2025-08-21 13:51:47,519 - claude_sonnet_agent - INFO - Claude Sonnet agent shutdown complete
